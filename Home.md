@@ -1,1 +1,1 @@
-Welcome to the opera-android-sdk wiki!
+Welcome to the android-sdk wiki!
